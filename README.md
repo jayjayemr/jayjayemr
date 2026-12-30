@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @jayjayemr
-- 👀 I’m interested in web development
+- 👀 I’m interested in python development
 - 🌱 I’m currently learning machine learning
 - 💞️ I’m looking to collaborate on research
 - 📫 How to reach me jerome.pouilloux[at]gmail.com
